@@ -1,0 +1,13 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: hospital-app
+resources:
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+# The CI pipeline pushes <dockerhub-username>/hospital-backend:<7-char-sha> and then
+# rewrites newTag below automatically (update-gitops-manifest job).
+images:
+  - name: DOCKERHUB_USERNAME/hospital-backend
+    newName: nagaraju630/hospital-backend
+    newTag: "latest"
