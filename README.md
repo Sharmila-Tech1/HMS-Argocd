@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # hospital-app manifests (single source of truth)
 
 Argo CD watches this repo. Whatever is on `main` is what runs in the cluster.
@@ -51,3 +52,6 @@ and pushes. Argo CD syncs automatically. (You can also edit `newTag` by hand.)
 - Build the frontend image with `VITE_API_URL=/api` (or `REACT_APP_API_URL=/api`) so it calls the backend through the ingress.
 - Ingress class is `nginx`. On k3s (Traefik) change `ingressClassName` in both `ingress.yaml` files.
 - Private registry images need an `imagePullSecret` (commented out in both deployments).
+=======
+# HMS-Argocd
+>>>>>>> 30d0f4d57488eac70eb1a774102184fb3045dfbd
